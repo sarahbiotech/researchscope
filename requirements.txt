@@ -1,0 +1,7 @@
+streamlit
+torch
+transformers
+PyPDF2
+numpy
+pandas
+scikit-learn
